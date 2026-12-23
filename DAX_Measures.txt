@@ -1,0 +1,36 @@
+POWER BI STARTER DAX MEASURES
+Create these in Power BI after loading the CSV and naming the table Sales.
+
+Total Revenue = SUM(Sales[Revenue])
+
+Total Profit = SUM(Sales[Profit])
+
+Total Orders = DISTINCTCOUNT(Sales[Order_ID])
+
+Units Sold = SUM(Sales[Quantity])
+
+Average Order Value = DIVIDE([Total Revenue], [Total Orders], 0)
+
+Profit Margin % = DIVIDE([Total Profit], [Total Revenue], 0)
+
+Total Cost = SUM(Sales[Cost])
+
+Revenue Previous Year =
+CALCULATE(
+    [Total Revenue],
+    SAMEPERIODLASTYEAR('Date'[Date])
+)
+
+Revenue YoY % =
+DIVIDE(
+    [Total Revenue] - [Revenue Previous Year],
+    [Revenue Previous Year],
+    0
+)
+
+IMPORTANT:
+- Create a Date table in Power BI and mark it as the Date table.
+- Relate Date[Date] to Sales[Order_Date].
+- Format Total Revenue, Total Profit, Total Cost, and Average Order Value as currency.
+- Format Profit Margin % and Revenue YoY % as percentages.
+- SAMEPERIODLASTYEAR requires a proper Date table and a date relationship.

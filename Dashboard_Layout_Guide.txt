@@ -1,0 +1,45 @@
+POWER BI DASHBOARD LAYOUT GUIDE
+
+REPORT TITLE:
+Sales Performance Analysis
+
+PAGE 1 — SALES OVERVIEW
+Top row KPI cards:
+- Total Revenue
+- Total Profit
+- Total Orders
+- Units Sold
+- Profit Margin %
+
+Middle visuals:
+- Line chart: Revenue by Month (Date table)
+- Clustered column chart: Revenue by Category
+- Bar chart: Revenue by Region
+
+Slicers:
+- Year
+- Region
+- Sales Channel
+- Category
+
+PAGE 2 — PRODUCT ANALYSIS
+- Bar chart: Revenue by Product
+- Bar chart: Profit by Product
+- Column chart: Quantity Sold by Category
+- Table: Product, Revenue, Cost, Profit, Profit Margin
+
+PAGE 3 — REGION & CHANNEL
+- Column chart: Revenue by Region
+- Donut chart: Revenue by Sales Channel
+- Matrix: Region x Sales Channel with Revenue and Profit
+- KPI cards for Total Revenue and Total Profit
+
+DESIGN
+- Canvas: 16:9 widescreen
+- Background: white or very light gray
+- Theme: navy blue with restrained teal accents
+- Use consistent titles, readable labels, and currency formatting
+- Avoid overcrowding; align visuals and slicers
+- Add a footer note: "Synthetic practice dataset — portfolio project"
+
+This guide is a design plan, not an actual Power BI dashboard file.

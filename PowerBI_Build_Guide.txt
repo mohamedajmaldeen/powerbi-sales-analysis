@@ -1,0 +1,31 @@
+POWER BI BUILD GUIDE (Power BI Desktop required)
+
+1. Open Power BI Desktop on a Windows computer.
+2. Choose Home > Get Data > Text/CSV.
+3. Select powerbi_sales_dataset.csv and choose Transform Data.
+4. In Power Query:
+   - Set Order_Date to Date.
+   - Set Quantity to Whole Number.
+   - Set Unit_Price, Revenue, Cost, Profit to Decimal Number or Currency.
+   - Set Discount_Rate to Percentage.
+   - Check for blank rows and errors.
+5. Choose Close & Apply.
+6. Rename the imported table to Sales if needed.
+7. Create a Date table using Modeling > New Table:
+   Date = CALENDAR(MIN(Sales[Order_Date]), MAX(Sales[Order_Date]))
+8. Add a Year column:
+   Year = YEAR('Date'[Date])
+   Add a Month column:
+   Month = FORMAT('Date'[Date], "MMM")
+   Add a Month Number column:
+   Month Number = MONTH('Date'[Date])
+   Sort Month by Month Number.
+9. Create a relationship from Date[Date] to Sales[Order_Date].
+10. Create measures from DAX_Measures.txt using Modeling > New measure.
+11. Build the report using Dashboard_Layout_Guide.txt.
+12. Save as Mohamed_Ajmaldeen_Sales_Analysis.pbix.
+13. Export a dashboard screenshot as PNG for GitHub.
+14. Upload the CSV, PBIX, screenshot, DAX text file, and README to your GitHub repository.
+
+NOTE:
+Power BI Desktop is needed to create a real PBIX file. This starter package provides the data and build instructions, not a finished PBIX.
